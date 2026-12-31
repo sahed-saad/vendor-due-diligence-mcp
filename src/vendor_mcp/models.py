@@ -111,3 +111,6 @@ class VendorBriefResponse(BaseModel):
     wikipedia: CompanyProfileResult
     hacker_news: HnSignalsResult
     internal_contract: InternalContractResult
+
+# Test first run with 
+# uv run python -c "from vendor_mcp.config import load_settings; from vendor_mcp.models import VendorBriefResponse; s = load_settings(); print('Config OK ->', s.sec_user_agent); print('Brief fields ->', list(VendorBriefResponse.model_fields.keys()))"
